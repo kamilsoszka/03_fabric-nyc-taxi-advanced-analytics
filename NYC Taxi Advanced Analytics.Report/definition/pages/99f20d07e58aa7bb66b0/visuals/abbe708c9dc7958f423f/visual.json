@@ -1,0 +1,99 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "abbe708c9dc7958f423f",
+  "position": {
+    "x": 20,
+    "y": 54,
+    "z": 0,
+    "height": 78,
+    "width": 910,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "drillFilterOtherVisuals": true,
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Total Trips"
+                }
+              },
+              "queryRef": "_Measures.Total Trips",
+              "nativeQueryRef": "Total Trips",
+              "displayName": "Total Trips"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Rainy Day Trips"
+                }
+              },
+              "queryRef": "_Measures.Rainy Day Trips",
+              "nativeQueryRef": "Rainy Day Trips",
+              "displayName": "Rainy Trips"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Dry Day Trips"
+                }
+              },
+              "queryRef": "_Measures.Dry Day Trips",
+              "nativeQueryRef": "Dry Day Trips",
+              "displayName": "Dry Trips"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Average Temperature (F)"
+                }
+              },
+              "queryRef": "_Measures.Average Temperature (F)",
+              "nativeQueryRef": "Average Temperature (F)",
+              "displayName": "Avg Temp (°F)"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Average Precipitation (in)"
+                }
+              },
+              "queryRef": "_Measures.Average Precipitation (in)",
+              "nativeQueryRef": "Average Precipitation (in)",
+              "displayName": "Avg Precip (in)"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

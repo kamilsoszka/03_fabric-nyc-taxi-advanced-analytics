@@ -13,7 +13,7 @@ annotation PBI_QueryOrder = ["DatabaseQuery"]
 
 annotation PBI_ProTooling = ["WebModelingEdit","TMDLView_Desktop","DaxQueryView_Desktop"]
 
-ref table vw_TripAnalytics
+ref table fact_TripAnalytics
 ref table Date
 ref table Geography
 ref table HackneyLicense

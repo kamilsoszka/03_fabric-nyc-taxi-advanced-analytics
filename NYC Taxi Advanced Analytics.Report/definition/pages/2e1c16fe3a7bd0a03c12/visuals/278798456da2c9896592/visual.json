@@ -1,0 +1,99 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "278798456da2c9896592",
+  "position": {
+    "x": 20,
+    "y": 54,
+    "z": 0,
+    "height": 78,
+    "width": 910,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "drillFilterOtherVisuals": true,
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Total Trips"
+                }
+              },
+              "queryRef": "_Measures.Total Trips",
+              "nativeQueryRef": "Total Trips",
+              "displayName": "Total Trips"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Total Distance Miles"
+                }
+              },
+              "queryRef": "_Measures.Total Distance Miles",
+              "nativeQueryRef": "Total Distance Miles",
+              "displayName": "Total Miles"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Average Distance Miles"
+                }
+              },
+              "queryRef": "_Measures.Average Distance Miles",
+              "nativeQueryRef": "Average Distance Miles",
+              "displayName": "Avg Miles"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Average Duration Minutes"
+                }
+              },
+              "queryRef": "_Measures.Average Duration Minutes",
+              "nativeQueryRef": "Average Duration Minutes",
+              "displayName": "Avg Minutes"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Average Speed MPH"
+                }
+              },
+              "queryRef": "_Measures.Average Speed MPH",
+              "nativeQueryRef": "Average Speed MPH",
+              "displayName": "Avg MPH"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

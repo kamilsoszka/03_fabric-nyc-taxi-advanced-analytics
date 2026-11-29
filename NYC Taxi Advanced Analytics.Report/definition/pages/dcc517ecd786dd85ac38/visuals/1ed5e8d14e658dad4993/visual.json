@@ -1,0 +1,99 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "1ed5e8d14e658dad4993",
+  "position": {
+    "x": 20,
+    "y": 54,
+    "z": 0,
+    "height": 78,
+    "width": 910,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "drillFilterOtherVisuals": true,
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Recorded Revenue"
+                }
+              },
+              "queryRef": "_Measures.Recorded Revenue",
+              "nativeQueryRef": "Recorded Revenue",
+              "displayName": "Pickup Rev"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Revenue by Dropoff Geography"
+                }
+              },
+              "queryRef": "_Measures.Revenue by Dropoff Geography",
+              "nativeQueryRef": "Revenue by Dropoff Geography",
+              "displayName": "Dropoff Rev"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Total Trips"
+                }
+              },
+              "queryRef": "_Measures.Total Trips",
+              "nativeQueryRef": "Total Trips",
+              "displayName": "Pickup Trips"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Trips by Dropoff Geography"
+                }
+              },
+              "queryRef": "_Measures.Trips by Dropoff Geography",
+              "nativeQueryRef": "Trips by Dropoff Geography",
+              "displayName": "Dropoff Trips"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Tip Rate"
+                }
+              },
+              "queryRef": "_Measures.Tip Rate",
+              "nativeQueryRef": "Tip Rate",
+              "displayName": "Tip Rate"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

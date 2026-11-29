@@ -4,6 +4,7 @@ table Weather
 
 	column DateID
 		dataType: int64
+		isHidden
 		formatString: 0
 		sourceProviderType: int
 		lineageTag: 7b9e56b2-02b8-4d2e-8f6a-1b4f953519fd
@@ -15,38 +16,37 @@ table Weather
 
 	column GeographyID
 		dataType: int64
+		isHidden
 		formatString: 0
 		sourceProviderType: int
 		lineageTag: d1047bf2-7623-4aee-8fe5-08198ad13e28
 		sourceLineageTag: GeographyID
-		summarizeBy: count
+		summarizeBy: none
 		sourceColumn: GeographyID
 
 		annotation SummarizationSetBy = Automatic
 
 	column PrecipitationInches
 		dataType: double
+		formatString: 0.00
 		sourceProviderType: float
 		lineageTag: 32e38580-f9bf-4132-a51a-634d0e58be12
 		sourceLineageTag: PrecipitationInches
-		summarizeBy: sum
+		summarizeBy: none
 		sourceColumn: PrecipitationInches
 
 		annotation SummarizationSetBy = Automatic
 
-		annotation PBI_FormatHint = {"isGeneralNumber":true}
-
 	column AvgTemperatureFahrenheit
 		dataType: double
+		formatString: 0.0
 		sourceProviderType: float
 		lineageTag: ae74bb64-1b15-481a-b246-e985f94c846d
 		sourceLineageTag: AvgTemperatureFahrenheit
-		summarizeBy: sum
+		summarizeBy: none
 		sourceColumn: AvgTemperatureFahrenheit
 
 		annotation SummarizationSetBy = Automatic
-
-		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
 	partition Weather = entity
 		mode: directLake

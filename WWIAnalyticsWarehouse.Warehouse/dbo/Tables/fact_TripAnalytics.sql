@@ -1,0 +1,35 @@
+CREATE TABLE [dbo].[fact_TripAnalytics] (
+    [DateID]                   INT             NULL,
+    [MedallionID]              INT             NULL,
+    [HackneyLicenseID]         INT             NULL,
+    [PickupTimeID]             INT             NULL,
+    [DropoffTimeID]            INT             NULL,
+    [PickupGeographyID]        INT             NULL,
+    [DropoffGeographyID]       INT             NULL,
+    [PickupLatitude]           FLOAT (53)      NULL,
+    [PickupLongitude]          FLOAT (53)      NULL,
+    [PickupLatLong]            VARCHAR (50)    NULL,
+    [DropoffLatitude]          FLOAT (53)      NULL,
+    [DropoffLongitude]         FLOAT (53)      NULL,
+    [DropoffLatLong]           VARCHAR (50)    NULL,
+    [PassengerCount]           INT             NULL,
+    [TripDurationSeconds]      INT             NULL,
+    [TripDistanceMiles]        FLOAT (53)      NULL,
+    [PaymentType]              VARCHAR (50)    NULL,
+    [FareAmount]               DECIMAL (18, 2) NULL,
+    [SurchargeAmount]          DECIMAL (18, 2) NULL,
+    [TaxAmount]                DECIMAL (18, 2) NULL,
+    [TipAmount]                DECIMAL (18, 2) NULL,
+    [TollsAmount]              DECIMAL (18, 2) NULL,
+    [RecordedTotalAmount]      DECIMAL (18, 2) NULL,
+    [CalculatedTotalAmount]    DECIMAL (18, 2) NULL,
+    [ReconciliationDifference] DECIMAL (18, 2) NULL,
+    [IsFinanciallyReconciled]  INT             NULL,
+    [AverageSpeedMph]          DECIMAL (18, 2) NULL,
+    [RevenuePerMile]           DECIMAL (18, 2) NULL,
+    [TipRate]                  DECIMAL (18, 4) NULL,
+    [_warehouse_loaded_at_utc] DATETIME2 (6)   NULL
+);
+
+
+GO
