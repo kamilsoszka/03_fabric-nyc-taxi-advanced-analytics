@@ -1,5 +1,7 @@
 # NYC Taxi Advanced Analytics in Microsoft Fabric
 
+[![CI](https://github.com/kamilsoszka/03_fabric-nyc-taxi-advanced-analytics/actions/workflows/ci.yml/badge.svg)](https://github.com/kamilsoszka/03_fabric-nyc-taxi-advanced-analytics/actions/workflows/ci.yml)
+
 An end-to-end analytics portfolio project built with **Microsoft Fabric Data Warehouse**, **Fabric Data Pipeline**, **Direct Lake Semantic Model**, **Programmatic PBIR Power BI Report (`NYC Taxi Report Builder`)**, **Live Excel PivotTables**, **T-SQL**, **DAX**, **TMDL**, and **native GitHub integration**.
 
 The solution transforms the Wide World Importers NYC Taxi sample dataset into a materialized, Direct Lake–ready Star Schema with financial reconciliation controls, operational KPIs, weather impact analysis (`CROSSFILTER`), pickup vs. drop-off analysis (`USERELATIONSHIP`), six interactive Power BI report pages, and live Excel validation.
@@ -164,6 +166,18 @@ Excel connects directly to `NYC Taxi Analytics` (`Insert → PivotTable → From
 7. In Excel, open `Insert → PivotTable → From Power BI` → `NYC Taxi Analytics` and refresh the live connection.
 
 ---
+
+### Local validation
+
+```bash
+python -m pip install -e .[dev]
+ruff check src tests && ruff format --check src tests
+python src/pm_analytics/tmdl_validator.py
+python src/pm_analytics/pbir_validator.py
+python src/pm_analytics/sql_validator.py
+python src/pm_analytics/notebook_validator.py
+pytest -q
+```
 
 ## Limitations
 
