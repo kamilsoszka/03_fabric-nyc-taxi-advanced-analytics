@@ -1,0 +1,42 @@
+name: CI - Quality, Tests & Governance
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install ruff
+        run: python -m pip install --upgrade pip ruff
+      - name: Ruff check
+        run: ruff check src tests
+      - name: Ruff format check
+        run: ruff format --check src tests
+
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install pytest
+        run: python -m pip install --upgrade pip pytest
+      - name: Run TMDL validator
+        run: python src/pm_analytics/tmdl_validator.py
+      - name: Run PBIR validator
+        run: python src/pm_analytics/pbir_validator.py
+      - name: Run SQL validator
+        run: python src/pm_analytics/sql_validator.py
+      - name: Run Notebook validator
+        run: python src/pm_analytics/notebook_validator.py
+      - name: Run pytest
+        run: pytest -q
