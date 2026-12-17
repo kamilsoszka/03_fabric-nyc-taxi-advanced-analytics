@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+.venv-*/
+venv/
+
+# Environment & secrets
+.env
+.env.*
+*.pfx
+*.pem
+*.key
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local Fabric / Power BI artifacts
+.pbi/
+localSettings.json
+cache.abf
+*.pbix
+
+# Validator backups
+.tmdl_backup/
+.pbir_backup/
+.hygiene_backup/
+.notebook_backup/
+
+# Temporary audit bundles
+audit_bundle.txt
+diag*.txt

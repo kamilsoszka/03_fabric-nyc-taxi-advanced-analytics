@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nyc-taxi-fabric-analytics"
+version = "1.1.0"
+description = "NYC Taxi Advanced Analytics in Microsoft Fabric — TMDL/PBIR validation, SQL parity checks, and repository hygiene."
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Kamil Soszka" }]
+
+[project.optional-dependencies]
+dev = [
+    "ruff>=0.6",
+    "pytest>=8.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 120
+extend-exclude = [
+    ".venv",
+    ".venv-*",
+    "*.Report",
+    "*.SemanticModel",
+    "*.Notebook",
+    "*.Warehouse",
+    "*.DataPipeline",
+    "images",
+]
+
+[tool.ruff.lint]
+select = ["E", "F", "W"]
+ignore = []
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
